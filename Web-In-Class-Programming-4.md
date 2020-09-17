@@ -18,7 +18,7 @@ Please find the CSS code below.
 
 Please find the code Responsible for showing the image when hover is upDate funtion and to remove hove unDo function:
 
-https://github.com/LalithChandraAttaluri/WebMobile-2020Fall/blob/master/Web_Lesson4/Documentation/hover_js.PNG
+![](https://github.com/LalithChandraAttaluri/WebMobile-2020Fall/blob/master/Web_Lesson4/Documentation/hover_js.PNG)
 
 Please find the output below.
 
