@@ -12,8 +12,8 @@ Create a Medical Assistant Application in the following steps.
 
 <table>
     <tr>
-        <th>**Question**</th>
-        <th>**Answer**</th>
+        <th>Question</th>
+        <th>Answer</th>
     </tr>
     <tr>
         <td>I am not feeling well. What should I do?</td>
