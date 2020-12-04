@@ -32,3 +32,26 @@ Create a Medical Assistant Application in the following steps.
         <td>I think you have a fever. Please take this medicine.</td>
     </tr>
 </table>
+
+## Approach:
+Automatically Should say "Hello" when opened App.
+
+![](https://github.com/LalithChandraAttaluri/WebMobile-2020Fall/blob/master/Mobile_Lesson6/Documentation/3.PNG)
+
+Response Based on Name and Saving name into editor object. And User input - I am not feeling good. What should I do?
+
+![](https://github.com/LalithChandraAttaluri/WebMobile-2020Fall/blob/master/Mobile_Lesson6/Documentation/4.PNG)
+
+What time is it?
+What medicines should I take?
+Thank you, my Medical Assistant
+
+![](https://github.com/LalithChandraAttaluri/WebMobile-2020Fall/blob/master/Mobile_Lesson6/Documentation/5.PNG)
+
+![](https://github.com/LalithChandraAttaluri/WebMobile-2020Fall/blob/master/Mobile_Lesson6/Documentation/6.PNG)
+
+## Output:
+
+![](https://github.com/LalithChandraAttaluri/WebMobile-2020Fall/blob/master/Mobile_Lesson6/Documentation/1.PNG)
+
+![](https://github.com/LalithChandraAttaluri/WebMobile-2020Fall/blob/master/Mobile_Lesson6/Documentation/2.PNG)
